@@ -1,0 +1,29 @@
+# 簡介
+此專案由AIF([財團法人人工智慧科技基金會](https://aif.tw/))維護製作，希望透過結合市面上各個優秀的MLOps開源軟體的優點，讓使用者可以更快速親民的接觸MLOps的世界。
+
+# 特色
+目前市面上 MLOps 有非常多已開發軟體可以選用，在眾多百花撩亂的產品中，我們挑選了優秀的幾個項目，並重新整合後讓使用者們可以更快速上手，且更能發揮到每個產品的優點。
+這些環境在此專案都使用 Docker 建置，方便使用者快速建立環境且跨平台使用，省去建立環境時除錯的麻煩。
+
+我們將幾個優秀的工具結合在一起且取其優點，例如 MLFlow、DVC、Prefect 及 MinIO，如果您有興趣瞭解為什麼挑這幾個項目可以至 [<由開發團隊的需求出發，從無到有設計一個實用的 MLOps 系統>](https://edge.aif.tw/design-mlops-system) 閱讀更多資訊。
+
+# 可以做到什麼
+此專案涵蓋了您所想的到所有市面上大多數的 MLOps 功能，包含**自動工作排程**、**資料與模型的版本控制**、**儲存每次的訓練結果及超參數組合**等，您也可以至範例章節下手，選擇自己會需要的功能做閱讀使用，若對 MLOps 有興趣也可以至 [<AI 專案開發一定要用 MLOps 嗎？從專案流程看起>](https://edge.aif.tw/about-mlops-project-flow) 查閱更多內容。
+
+# 建議閱讀順序
+請您先至[快速安裝](https://github.com/MagicUmom/MLOPsIsAllYouNeed/wiki/Quick-Install-%E2%80%90-%E5%BF%AB%E9%80%9F%E5%AE%89%E8%A3%9D)章節進行環境安裝
+
+接著若您是 AI 的初學者，可以由[快速上手](https://github.com/MagicUmom/MLOPsIsAllYouNeed/wiki/Quick-Start-%E2%80%90-%E5%BF%AB%E9%80%9F%E4%B8%8A%E6%89%8B)章節進行閱讀。
+
+若您是有立即 MLOps 功能的需求，可以直接從各個範例下手。
+
+[範例A - 實作系統建置與執行實驗](https://github.com/MagicUmom/MLOPsIsAllYouNeed/wiki/%E7%AF%84%E4%BE%8BA-%E2%80%90-%E5%AF%A6%E4%BD%9C%E7%B3%BB%E7%B5%B1%E5%BB%BA%E7%BD%AE%E8%88%87%E5%9F%B7%E8%A1%8C%E5%AF%A6%E9%A9%97)
+
+[範例B](https://google.com)
+
+[範例C](https://google.com)
+
+[範例D](https://google.com)
+
+   
+
