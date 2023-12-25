@@ -105,4 +105,4 @@
             
 
 # 佈署階段
-    流程皆與 Quick Start 相同
+    流程皆與 [0-Quick-start](https://) 相同
