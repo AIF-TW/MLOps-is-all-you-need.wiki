@@ -13,7 +13,7 @@
 
 首先開啟[NVIDIA System Management Interface](https://developer.nvidia.com/nvidia-system-management-interface)來確認顯示卡以及[CUDA](https://www.nvidia.com/zh-tw/geforce/technologies/cuda/)是否已設定好：
 
-![img](https://github.com/AIF-TW/MLOps-is-all-you-need/tree/main/4-GPU-agent/png/nvidia-smi.png)
+![img](https://github.com/AIF-TW/MLOps-is-all-you-need/blob/main/4-GPU-agent/png/nvidia-smi.png)
 
 假如能看到所有已裝備的GPU以及CUDA版本，就完成前置作業了。如果未能看到設備安裝的GPU，可能是因為沒有正確安裝驅動程式。
 
@@ -63,15 +63,15 @@ docker compose up -d --build
 ## 2.3 到Prefect UI確認
 前往`http://localhost:4200/`，進到Prefect UI確認剛才建立的排程是否有出現。
 
-![img](https://github.com/AIF-TW/MLOps-is-all-you-need/tree/main/4-GPU-agent/png/Prefect_flows.png)
+![img](https://github.com/AIF-TW/MLOps-is-all-you-need/blob/main/4-GPU-agent/png/Prefect_flows.png)
 
 如果還沒到排程的時間，程式就不會開始執行，我們可以用以下方式來快速執行一次：
 1. 展開「MNIST_gpu_0」或「MNIST_gpu_1」，會看到「model_training_mnist_gpu_0」或「model_training_mnist_gpu_1」，以下截圖是展開「MNIST_gpu_1」的樣子
 2. 點一下該卡片的右上角的「⋮」按鈕，點一下「Quick run」即可快速執行一次
 
-![img](https://github.com/AIF-TW/MLOps-is-all-you-need/tree/main/4-GPU-agent/png/Prefect_quick_run.png)
+![img](https://github.com/AIF-TW/MLOps-is-all-you-need/blob/main/4-GPU-agent/png/Prefect_quick_run.png)
 Flow Run隨即開始執行：
-![img](https://github.com/AIF-TW/MLOps-is-all-you-need/tree/main/4-GPU-agent/png/Prefect_flow_run.png)
+![img](https://github.com/AIF-TW/MLOps-is-all-you-need/blob/main/4-GPU-agent/png/Prefect_flow_run.png)
 
 到目前為止我們已經實際操作完CPU與GPU Agent的建立，並用來進行模型訓練，未來就能依設備與需求，自行組合出最適合團隊使用的Prefect pool。
 
@@ -80,7 +80,7 @@ Flow Run隨即開始執行：
 可以只執行一個Pool，透過`nvidia-smi`觀察該Pool所使用的GPU，是否與執行另一個Pool時有所不同。例如在此範例中，只執行`gpu_pool_0`的Pool，就會只使用到GPU 0的資源。
 
 > 使用「`watch`」工具定期執行`nvidia-smi`，就能隨時監控顯示卡運作情形。但由於該工具不會自動更新，我們可以在終端機輸入「`watch nvidia-smi`」，定期更新輸出資訊，例如下圖：
-![img](https://github.com/AIF-TW/MLOps-is-all-you-need/tree/main/4-GPU-agent/png/watch_nvidia-smi.png)
+![img](https://github.com/AIF-TW/MLOps-is-all-you-need/blob/main/4-GPU-agent/png/watch_nvidia-smi.png)
 
 ### 在Docker Compose指定使用某個GPU的方式
 以`flow_agent_pool_ml_gpu_0/docker-compose.yml`為範例（只保留跟GPU設定相關的內容，其他省略），只要在`deploy.resources.reservations`項目指定好`device_ids`，就能指定要使用哪一個GPU來執行這個Pool裡面的任務，例如：
