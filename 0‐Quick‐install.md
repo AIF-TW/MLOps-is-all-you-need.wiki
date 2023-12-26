@@ -3,7 +3,7 @@
 
 
 ## 系統架構
-![system plot](png/sys.png)
+![system plot](https://github.com/AIF-TW/MLOps-is-all-you-need/blob/main/0-Quick-Install/png/sys.png)
 
 
 ## 事前準備
@@ -145,13 +145,13 @@
 1. 若有看到以上的成功訊息後，接著可以透過在瀏覽器輸入對應的網址，開始使用以下 GUI 的服務
 - MinIO (網址: `http://localhost:9001`)
 
-![minio_s3_success_ui](png/minio_s3_success_ui.png)
+![minio_s3_success_ui](https://github.com/AIF-TW/MLOps-is-all-you-need/blob/main/0-Quick-Install/png/minio_s3_success_ui.png)
 - MLflow (網址: `http://localhost:5050`)
 
-![mlflow_server_success_ui](png/mlflow_server_success_ui.png)
+![mlflow_server_success_ui](https://github.com/AIF-TW/MLOps-is-all-you-need/blob/main/0-Quick-Install/png/mlflow_server_success_ui.png)
 - Prefect (網址: `http://localhost:4200`)
 
-![prefect_server_success_ui](png/prefect_server_success_ui.png)
+![prefect_server_success_ui](https://github.com/AIF-TW/MLOps-is-all-you-need/blob/main/0-Quick-Install/png/prefect_server_success_ui.png)
 
 
 ### 開發環境 ML Experimenter
@@ -198,7 +198,7 @@
 
 3. 同時也可以在 `Prefect` 的 GUI 介面看到新加入的排程
 
-![flow_scheduler_success_ui](png/flow_scheduler_success_ui.png)
+![flow_scheduler_success_ui](https://github.com/AIF-TW/MLOps-is-all-you-need/blob/main/0-Quick-Install/png/flow_scheduler_success_ui.png)
 
 ### 工作流程的執行服務 Flow Agent
 此服務在快速安裝時，僅利用範例專案做測試，測試後刪除。詳細使用方法請參考 [快速使用](https://) 章節。
