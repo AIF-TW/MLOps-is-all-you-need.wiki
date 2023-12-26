@@ -17,19 +17,19 @@
 
 接著可以按照順序逐一往下閱讀，或是有某項功能立即性的需求，也可以跳著閱讀。
 
-[2-Model-deploy](https://github.com/AIF-TW/MLOps-is-all-you-need/wiki/2%E2%80%90Model%E2%80%90deploy)
-- 利用MLFlow載入**前處理方式**及**模型推論方法**
+- [2-Model-deploy](https://github.com/AIF-TW/MLOps-is-all-you-need/wiki/2%E2%80%90Model%E2%80%90deploy)
 
-[3-MNIST-example](https://github.com/AIF-TW/MLOps-is-all-you-need/wiki/3%E2%80%90MNIST%E2%80%90example)
-- 此篇教學內容比較多，有以下
+  利用MLFlow載入**前處理方式**及**模型推論方法**
+
+- [3-MNIST-example](https://github.com/AIF-TW/MLOps-is-all-you-need/wiki/3%E2%80%90MNIST%E2%80%90example)
+
+  此篇教學內容比較多，有以下
     1. 透過DVC進行資料版本控制
     2. 使用MLflow追蹤模型訓練結果
     3. 透過Prefect對模型再訓練進行自動化的排程
 
-[4-GPU-agent](https://github.com/AIF-TW/MLOps-is-all-you-need/wiki/4%E2%80%90GPU%E2%80%90agent)
-- 建立多GPU實驗環境
+- [4-GPU-agent](https://github.com/AIF-TW/MLOps-is-all-you-need/wiki/4%E2%80%90GPU%E2%80%90agent)
 
-[5-Multi-computers-quick-install](https://github.com/AIF-TW/MLOps-is-all-you-need/wiki/5%E2%80%90Multi%E2%80%90computers%E2%80%90quick%E2%80%90install)
+  建立多GPU實驗環境
 
-   
-
+- [5-Multi-computers-quick-install](https://github.com/AIF-TW/MLOps-is-all-you-need/wiki/5%E2%80%90Multi%E2%80%90computers%E2%80%90quick%E2%80%90install)
