@@ -19,11 +19,11 @@
 
 [2-Model-deploy](https://github.com/AIF-TW/MLOps-is-all-you-need/wiki/2%E2%80%90Model%E2%80%90deploy)
 
-[3-MNIST-example](https://github.com/AIF-TW/MLOps-is-all-you-need/wiki/3-MNIST-example)
+[3-MNIST-example](https://github.com/AIF-TW/MLOps-is-all-you-need/wiki/3%E2%80%90MNIST%E2%80%90example)
 
-[4-GPU-agent](https://github.com/AIF-TW/MLOps-is-all-you-need/wiki/4-GPU-agent)
+[4-GPU-agent](https://github.com/AIF-TW/MLOps-is-all-you-need/wiki/4%E2%80%90GPU%E2%80%90agent)
 
-[5-Multi-computers-quick-install](https://github.com/AIF-TW/MLOps-is-all-you-need/wiki/5-Multi-computers-quick-install)
+[5-Multi-computers-quick-install](https://github.com/AIF-TW/MLOps-is-all-you-need/wiki/5%E2%80%90Multi%E2%80%90computers%E2%80%90quick%E2%80%90install)
 
    
 
