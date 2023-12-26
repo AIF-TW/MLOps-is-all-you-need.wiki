@@ -17,7 +17,7 @@
 
 若您是有立即 MLOps 功能的需求，可以直接從各個範例下手。
 
-[2-Model-deploy](https://github.com/AIF-TW/MLOps-is-all-you-need/wiki/2-Model-deploy)
+[2-Model-deploy](https://github.com/AIF-TW/MLOps-is-all-you-need/wiki/2%E2%80%90Model%E2%80%90deploy)
 
 [3-MNIST-example](https://github.com/AIF-TW/MLOps-is-all-you-need/wiki/3-MNIST-example)
 
