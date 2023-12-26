@@ -148,13 +148,13 @@ docker compose up --build
 接著進入[`http://localhost:8888`](http://localhost:8888)，即可進到Jupyter Notebook環境。
 
 在執行了幾次模型訓練後，可以進入MLflow UI來檢視剛才紀錄的實驗結果，進入MLflow UI後，點選實驗名稱「MNIST」進入到這個實驗的頁面：
-![image](./png/MLflow_exp.png)
+![image](https://github.com/AIF-TW/MLOps-is-all-you-need/blob/main/3-MNIST-example/png/MLflow_exp.png)
 
 進入實驗後，點選執行的`Run Name`即可檢視該次執行的結果：
-![image](./png/MLflow_run.png)
+![image](https://github.com/AIF-TW/MLOps-is-all-you-need/blob/main/3-MNIST-example/png/MLflow_run.png)
 
 可以看到左側有包含「Description」、「Datasets」等等的資訊可以展開，假如我們想要檢視此次的超參數設定，可以點選「Parameters」，就會看到模型訓練時的超參數：
-![image](./png/MLflow_params.png)
+![image](https://github.com/AIF-TW/MLOps-is-all-you-need/blob/main/3-MNIST-example/png/MLflow_params.png)
 
 ### 3.3 利用已部署上線的模型搜集資料，定期再訓練
 #### 3.3.1 製作自動化排程，並上傳至Prefect伺服器
@@ -193,16 +193,16 @@ docker compose up --build
 ````
 
 現在我們已經設定好排程，也建立好負責執行程式碼的Agent了，接著進入Prefect UI，在左側欄選擇「Flows」，確認是否出現「MNIST」
-![image](./png/Prefect_UI_check_flows.png)
+![image](https://github.com/AIF-TW/MLOps-is-all-you-need/blob/main/3-MNIST-example/png/Prefect_UI_check_flows.png)
 
 由於目前還沒到排程的指定時間，我們也可以強制執行一次。展開「MNIST」，到「model_training_mnist」卡片的右上角點選選項按鈕，點一下「Quick run」即可快速執行一次。
-![image](./png/Prefect_quick_run.png)
+![image](https://github.com/AIF-TW/MLOps-is-all-you-need/blob/main/3-MNIST-example/png/Prefect_quick_run.png)
 
 接著可以在左側欄位點選「Flow Runs」，點選剛才開始執行的任務（任務名稱為Prefect隨機生成）
-![image](./png/Prefect_go_to_flow_run.png)
+![image](https://github.com/AIF-TW/MLOps-is-all-you-need/blob/main/3-MNIST-example/png/Prefect_go_to_flow_run.png)
 
 就可以監控任務執行的狀態
-![image](./png/Prefect_running.png)
+![image](https://github.com/AIF-TW/MLOps-is-all-you-need/blob/main/3-MNIST-example/png/Prefect_running.png)
 
 * 補充：如果建立容器時在`docker compose up`加入`-d`，讓容器在背景執行，Docker便不會將輸出的資訊顯示在終端機，此時可以進到`flow_agent/`執行`docker compose logs`來查看容器執行時的輸出資訊。
 
