@@ -103,12 +103,7 @@
             
 
 # 佈署階段
-- 問號
-<br>
-流程皆與 [1-Quick-start](https://github.com/AIF-TW/MLOps-is-all-you-need/wiki/1%E2%80%90Quick%E2%80%90start) 相同
-<br>
-123
 
-- 請先完成[0-Quick-install](https://github.com/AIF-TW/MLOps-is-all-you-need/wiki/1%E2%80%90Quick%E2%80%90start)
+- 流程皆與[1-Quick-start](https://github.com/AIF-TW/MLOps-is-all-you-need/wiki/1%E2%80%90Quick%E2%80%90start)相同
 
 <br>
