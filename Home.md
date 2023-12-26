@@ -13,17 +13,17 @@
 # 建議閱讀順序
 請您先至[0-Quick-install](https://github.com/AIF-TW/MLOps-is-all-you-need/wiki/0-Quick-install)章節進行環境安裝
 
-接著可以從 [1-Quick-start](https://github.com/MagicUmom/MLOPsIsAllYouNeed/wiki/1-Quick-start)章節進行閱讀，了解整個系統大致上可以做到的功能。
+接著可以從 [1-Quick-start](https://github.com/AIF-TW/MLOps-is-all-you-need/wiki/1-Quick-start)章節進行閱讀，了解整個系統大致上可以做到的功能。
 
 若您是有立即 MLOps 功能的需求，可以直接從各個範例下手。
 
-[範例A - 實作系統建置與執行實驗](https://github.com/MagicUmom/MLOPsIsAllYouNeed/wiki/%E7%AF%84%E4%BE%8BA-%E2%80%90-%E5%AF%A6%E4%BD%9C%E7%B3%BB%E7%B5%B1%E5%BB%BA%E7%BD%AE%E8%88%87%E5%9F%B7%E8%A1%8C%E5%AF%A6%E9%A9%97)
+[2-Model-deploy](https://github.com/AIF-TW/MLOps-is-all-you-need/wiki/2-Model-deploy)
 
-[範例B](https://google.com)
+[3-MNIST-example](https://github.com/AIF-TW/MLOps-is-all-you-need/wiki/3-MNIST-example)
 
-[範例C](https://google.com)
+[4-GPU-agent](https://github.com/AIF-TW/MLOps-is-all-you-need/wiki/4-GPU-agent)
 
-[範例D](https://google.com)
+[5-Multi-computers-quick-install](https://github.com/AIF-TW/MLOps-is-all-you-need/wiki/5-Multi-computers-quick-install)
 
    
 
