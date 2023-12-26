@@ -11,9 +11,9 @@
 此專案涵蓋了您所想的到所有市面上大多數的 MLOps 功能，包含**自動工作排程**、**資料與模型的版本控制**、**儲存每次的訓練結果及超參數組合**等，您也可以至範例章節下手，選擇自己會需要的功能做閱讀使用，若對 MLOps 有興趣也可以至 [<AI 專案開發一定要用 MLOps 嗎？從專案流程看起>](https://edge.aif.tw/about-mlops-project-flow) 查閱更多內容。
 
 # 建議閱讀順序
-請您先至[0-Quick-install](https://github.com/AIF-TW/MLOps-is-all-you-need/wiki/0-Quick-install)章節進行環境安裝
+請您先至[0-Quick-install](https://github.com/AIF-TW/MLOps-is-all-you-need/wiki/0%E2%80%90Quick%E2%80%90install)章節進行環境安裝
 
-接著可以從 [1-Quick-start](https://github.com/AIF-TW/MLOps-is-all-you-need/wiki/1-Quick-start)章節進行閱讀，了解整個系統大致上可以做到的功能。
+接著可以從 [1-Quick-start](https://github.com/AIF-TW/MLOps-is-all-you-need/wiki/1%E2%80%90Quick%E2%80%90start)章節進行閱讀，了解整個系統大致上可以做到的功能。
 
 若您是有立即 MLOps 功能的需求，可以直接從各個範例下手。
 
