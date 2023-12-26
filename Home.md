@@ -22,9 +22,9 @@
 
 [3-MNIST-example](https://github.com/AIF-TW/MLOps-is-all-you-need/wiki/3%E2%80%90MNIST%E2%80%90example)
 - 此篇教學內容比較多，有以下
-1. 透過DVC進行資料版本控制
-2. 使用MLflow追蹤模型訓練結果
-3. 透過Prefect對模型再訓練進行自動化的排程
+    1. 透過DVC進行資料版本控制
+    2. 使用MLflow追蹤模型訓練結果
+    3. 透過Prefect對模型再訓練進行自動化的排程
 
 [4-GPU-agent](https://github.com/AIF-TW/MLOps-is-all-you-need/wiki/4%E2%80%90GPU%E2%80%90agent)
 - 建立多GPU實驗環境
